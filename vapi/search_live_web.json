@@ -1,0 +1,19 @@
+{
+  "type": "function",
+  "function": {
+    "name": "search_live_web",
+    "description": "Find current information such as recent news, weather and sports scores.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {"type": "string", "description": "Include city and date where relevant.", "maxLength": 350}
+      },
+      "required": ["query"]
+    }
+  },
+  "server": {
+    "url": "https://YOUR-TUNNEL.ngrok-free.app/vapi/tools",
+    "headers": {"X-Nova-Secret": "SET_PRIVATELY_IN_VAPI"},
+    "timeoutSeconds": 25
+  }
+}
